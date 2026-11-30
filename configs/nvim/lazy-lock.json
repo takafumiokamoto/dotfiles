@@ -1,6 +1,6 @@
 {
-  "blink.cmp": { "branch": "main", "commit": "3d3631f641e6e9b60066f269f435d23c524ceeb0" },
-  "blink.lib": { "branch": "main", "commit": "fd9a48ebbe6ec30d5dfcc5b42c243941ccdca1aa" },
+  "blink.cmp": { "branch": "main", "commit": "775f04214f163b3f8e0f0e464b5b437a363485e4" },
+  "blink.lib": { "branch": "main", "commit": "5c8115d95a46aaaf5097fb375d9ef934de0da8d4" },
   "codediff.nvim": { "branch": "main", "commit": "eee54e78e6f152a6eb03b090e95f7576c96a5ad9" },
   "conform.nvim": { "branch": "master", "commit": "016802de402556da54c36bd7359b441266b01cdd" },
   "doom-one.nvim": { "branch": "main", "commit": "960d8bf49904001b7cf37fdc34ca18dffb21b024" },

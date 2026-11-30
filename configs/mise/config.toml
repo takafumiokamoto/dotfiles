@@ -31,7 +31,7 @@ show_pathbar = true
 preferred_view_style = "list"
 
 [bootstrap.macos.keyboard]
-key_repeat = 5
+key_repeat = 3
 initial_key_repeat = 30
 press_and_hold = false
 fn_state = true

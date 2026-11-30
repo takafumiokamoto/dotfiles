@@ -659,33 +659,33 @@ url = "https://github.com/npryce/adr-tools/archive/refs/tags/3.0.0.tar.gz"
 url_api = "https://api.github.com/repos/npryce/adr-tools/tarball/3.0.0"
 
 [[tools.aws-cli]]
-version = "2.42.4"
+version = "2.42.5"
 backend = "aqua:aws/aws-cli"
 specifiers = ["latest"]
 
 [tools.aws-cli."platforms.linux-arm64"]
-checksum = "sha256:d0203a83caa162118c128ad16bc6c11835e998bd23763a3b195aeb323c78d010"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.42.4.zip"
+checksum = "sha256:57cb17bdd0327a5685a12d3255b7a3b223f639f566e934ef3d2fa4557bd71675"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.42.5.zip"
 
 [tools.aws-cli."platforms.linux-arm64-musl"]
-checksum = "sha256:d0203a83caa162118c128ad16bc6c11835e998bd23763a3b195aeb323c78d010"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.42.4.zip"
+checksum = "sha256:57cb17bdd0327a5685a12d3255b7a3b223f639f566e934ef3d2fa4557bd71675"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.42.5.zip"
 
 [tools.aws-cli."platforms.linux-x64"]
-checksum = "sha256:8998885d7fc32370c50efc2e44746c34b222a03d70015113a5554f98be79165c"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.42.4.zip"
+checksum = "sha256:7694a5b0bdd31ddccdbe9c103849cfe1a2aa4b4768e803a50ae94610aa970800"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.42.5.zip"
 
 [tools.aws-cli."platforms.linux-x64-musl"]
-checksum = "sha256:8998885d7fc32370c50efc2e44746c34b222a03d70015113a5554f98be79165c"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.42.4.zip"
+checksum = "sha256:7694a5b0bdd31ddccdbe9c103849cfe1a2aa4b4768e803a50ae94610aa970800"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.42.5.zip"
 
 [tools.aws-cli."platforms.macos-arm64"]
-checksum = "blake3:da541a583d603877442def4644952a258b57cadb85b46c316318dde61c36fe8f"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.42.4.pkg"
+checksum = "blake3:20d2638d5c862713b86d1a866ec441038476ac4f16fa728bf3b7b38d39f6c326"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.42.5.pkg"
 
 [tools.aws-cli."platforms.macos-x64"]
-checksum = "sha256:6f5a5d523f128bfa736841523fabe936a9a4c9da7fce7273c535043a53016ea5"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.42.4.pkg"
+checksum = "sha256:9f69f236d7ceb66945c83daa39f95b692c7a6ad8da73bed67d570ee3cfe503d0"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.42.5.pkg"
 
 [[tools.claude]]
 version = "2.1.332"
@@ -1408,6 +1408,27 @@ checksum_source = "mise-versions"
 url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.2/lua-language-server-3.19.2-win32-x64.zip"
 url_api = "https://api.github.com/repos/LuaLS/lua-language-server/releases/assets/635856461"
 
+[[tools.neovim]]
+version = "0.12.6"
+backend = "vfox:jdx/vfox-neovim"
+specifiers = ["latest"]
+
+[tools.neovim."platforms.linux-arm64"]
+checksum = "sha256:8f1f64a0bdb97247034038c3823c6cbad5bdf9ecd5751b85494b71c3ee04c815"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-arm64.tar.gz"
+
+[tools.neovim."platforms.linux-arm64-musl"]
+checksum = "sha256:8f1f64a0bdb97247034038c3823c6cbad5bdf9ecd5751b85494b71c3ee04c815"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-arm64.tar.gz"
+
+[tools.neovim."platforms.linux-x64"]
+checksum = "sha256:474430d53e6264f6d6dd18db42d6dc9df3a1b56ca9e88a325bbf860e1a811d87"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.tar.gz"
+
+[tools.neovim."platforms.linux-x64-musl"]
+checksum = "sha256:474430d53e6264f6d6dd18db42d6dc9df3a1b56ca9e88a325bbf860e1a811d87"
+url = "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.tar.gz"
+
 [[tools.node]]
 version = "26.13.1"
 backend = "core:node"
@@ -1716,7 +1737,7 @@ url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780739355"
 
 [[tools.rust]]
-version = "1.100.0"
+version = "1.100.1"
 backend = "core:rust"
 specifiers = ["latest"]
 

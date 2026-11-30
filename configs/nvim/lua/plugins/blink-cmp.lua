@@ -5,7 +5,6 @@ return {
         "rafamadriz/friendly-snippets",
     },
     build = {
-        -- build() writes cargo's output only to blink's log file, so run cargo through lazy first to see it.
         "cargo build --release",
         function()
             require("blink.cmp").build():pwait()
@@ -13,8 +12,11 @@ return {
     },
 
     opts = {
-        keymap = { preset = "default" },
-        completion = { documentation = { auto_show = false } },
+        keymap = {
+            preset = "default",
+            ["<C-l>"] = { "show" },
+        },
+        completion = { documentation = { auto_show = true } },
         sources = { default = { "lsp", "path", "snippets", "buffer" } },
         fuzzy = { implementation = "rust" },
     },

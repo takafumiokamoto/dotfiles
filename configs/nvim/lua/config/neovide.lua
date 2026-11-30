@@ -12,8 +12,8 @@ vim.g.neovide_hide_mouse_when_typing = true
 vim.g.neovide_title_background_color = main_color
 --vim.g.neovide_title_text_color = "white"
 vim.g.neovide_title_text_color = main_color
-vim.g.neovide_floating_blur_amount_x = 2.0
-vim.g.neovide_floating_blur_amount_y = 2.0
+vim.g.neovide_floating_blur_amount_x = 0.0
+vim.g.neovide_floating_blur_amount_y = 0.0
 vim.g.neovide_input_macos_option_key_is_meta = "only_left"
 
 vim.g.neovide_input_ime = false
@@ -21,9 +21,16 @@ local ime_input = vim.api.nvim_create_augroup("ime_input", { clear = true })
 local function set_ime(args)
     vim.g.neovide_input_ime = args.event:match("Enter$") ~= nil
 end
-vim.api.nvim_create_autocmd({ "InsertEnter", "InsertLeave", "TermEnter", "TermLeave" }, {
+-- ModeChanged, not InsertLeave: InsertLeave does not fire when leaving insert mode with <C-c>.
+vim.api.nvim_create_autocmd("ModeChanged", {
     group = ime_input,
-    callback = set_ime,
+    callback = function()
+        local mode = vim.v.event.new_mode
+        -- The command line is handled by the autocmd below.
+        if mode:sub(1, 1) ~= "c" then
+            vim.g.neovide_input_ime = mode:match("^[iRt]") ~= nil
+        end
+    end,
 })
 vim.api.nvim_create_autocmd({ "CmdlineEnter", "CmdlineLeave" }, {
     group = ime_input,

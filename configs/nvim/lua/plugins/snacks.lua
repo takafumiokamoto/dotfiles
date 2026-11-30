@@ -35,13 +35,13 @@ return {
         { "<leader>bd", snacks("bufdelete"), desc = "Delete Buffer" },
         { "<leader>z", snacks("zen"), desc = "Toggle Zen Mode" },
         {
-            "<c-\\>",
+            "<C-S-j>",
             snacks("terminal", nil, {
                 win = {
                     position = "float",
                     border = "rounded",
                     keys = {
-                        hide_terminal = { "<c-\\>", "hide", mode = "t", desc = "Hide Terminal" },
+                        hide_terminal = { "<C-S-j>", "hide", mode = "t", desc = "Hide Terminal" },
                     },
                 },
             }),
