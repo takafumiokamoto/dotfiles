@@ -17,4 +17,4 @@ if [[ "$(mise doctor 2>/dev/null)" == *"self_update_available: yes"* ]]; then
 fi
 mise up
 nvim --headless -c "Lazy! update" -c "qa"
-mise prune
+mise prune --yes
