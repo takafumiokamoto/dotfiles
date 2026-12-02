@@ -129,6 +129,7 @@ adr-tools = "latest"
 # macos
 "~/.config/karabiner" = { source = "../karabiner", mode = "symlink", variants = [{ os = "macos" }] }
 "~/.config/amethyst" = { source = "../amethyst", mode = "symlink", variants = [{ os = "macos" }] }
+"~/.config/aerospace" = { source = "../aerospace", mode = "symlink", variants = [{ os = "macos" }] }
 
 # unix
 "~/.config/kitty" = { source = "../kitty", mode = "symlink", variants = [{ os = "unix" }] }
