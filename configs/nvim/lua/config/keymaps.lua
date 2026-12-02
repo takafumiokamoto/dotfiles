@@ -58,6 +58,7 @@ vim.keymap.set("i", "<C-e>", "<End>", { desc = "End of line" })
 
 vim.keymap.set("n", "<leader>us", function()
     vim.o.laststatus = vim.o.laststatus == 0 and 3 or 0
+    vim.o.cmdheight = vim.o.cmdheight == 0 and 1 or 0
 end, { desc = "Toggle status line" })
 
 -- diagnostics
