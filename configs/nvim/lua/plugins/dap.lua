@@ -9,7 +9,7 @@ return {
         "rcarriga/nvim-dap-ui",
         "nvim-neotest/nvim-nio",
     },
-    lazy = false,
+    cmd = { "DapContinue", "DapToggleBreakpoint", "DapNew" },
     keys = {
         { "<F5>", "<cmd>DapContinue<cr>", desc = "Debug: Start/Continue" },
         { "<leader>ds", "<cmd>DapContinue<cr>", desc = "Debug: Start/Continue" },
@@ -38,10 +38,12 @@ return {
 
         require("dapui").setup({})
 
+        local function set_debug_hl()
+            vim.api.nvim_set_hl(0, "debugPC", { bg = "#484815" })
+        end
+        set_debug_hl()
         vim.api.nvim_create_autocmd("ColorScheme", {
-            callback = function()
-                vim.api.nvim_set_hl(0, "debugPC", { bg = "#484815" })
-            end,
+            callback = set_debug_hl,
         })
 
         dap.adapters.debugpy = {

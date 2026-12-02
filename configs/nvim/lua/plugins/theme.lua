@@ -1,6 +1,7 @@
 return {
     {
         "NTBBloodbath/doom-one.nvim",
+        lazy = true,
         config = function()
             -- Override the palette's background (default: #282c34)
             require("doom-one.colors").dark.bg = "#202224"
@@ -8,9 +9,12 @@ return {
     },
     {
         "danilo-augusto/vim-afterglow",
+        lazy = true,
     },
     {
         "ramojus/mellifluous.nvim",
+        lazy = false,
+        priority = 1000,
         config = function()
             require("mellifluous").setup({
                 color_overrides = {
