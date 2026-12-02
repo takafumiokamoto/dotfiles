@@ -1,6 +1,6 @@
-export PATH="$HOME/.local/bin:$PATH"
-export STARSHIP_CONFIG=$HOME/.config/starship/starship.toml
+typeset -U path PATH
 
+export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
 export XDG_CONFIG_HOME="$HOME/.config"
 export EDITOR=nvim
 
