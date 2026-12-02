@@ -26,7 +26,3 @@ fi
 ask() (cd ~/ask && claude -n ask "$@")
 askg() (cd ~/ask && agy "$@")
 askx() (cd ~/ask && codex --search "$@")
-
-
-# Added by Antigravity CLI installer
-export PATH="/Users/takafumiokamoto/.local/bin:$PATH"
