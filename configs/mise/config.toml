@@ -54,7 +54,6 @@ golangci-lint-langserver = "latest"
 # node
 node = "latest"
 "npm:@vtsls/language-server" = { version = "latest", depends = "node" }
-"npm:vscode-json-languageserver" = { version = "latest", depends = "node" }
 "npm:vscode-langservers-extracted" = { version = "latest", depends = "node" }
 pnpm = "latest"
 oxfmt = "latest"
@@ -79,7 +78,7 @@ lua-language-server = "latest"
 stylua = "latest"
 
 # shell
-"npm:bash-language-server" = "latest"
+"npm:bash-language-server" = { version = "latest", depends = "node" }
 shfmt = "latest"
 
 # YAML
@@ -124,9 +123,9 @@ adr-tools = "latest"
 "~/.claude/settings.json/shared" = { source = "../claude/settings.json", merge = true }
 "~/.claude/skills/english-proofreading" = { source = "../agents/skills/english-proofreading", mode = "symlink" }
 "~/.agents/skills/english-proofreading" = { source = "../agents/skills/english-proofreading", mode = "symlink" }
-"~/.docker/config.json/shared" = { source = "../docker/config.json", merge = true }
 
 # macos
+"~/.docker/config.json/shared" = { source = "../docker/config.json", merge = true, variants = [{ os = "macos" }] }
 "~/.config/karabiner" = { source = "../karabiner", mode = "symlink", variants = [{ os = "macos" }] }
 "~/.config/amethyst" = { source = "../amethyst", mode = "symlink", variants = [{ os = "macos" }] }
 "~/.config/aerospace" = { source = "../aerospace", mode = "symlink", variants = [{ os = "macos" }] }
