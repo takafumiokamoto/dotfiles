@@ -1,0 +1,5 @@
+# Override ~/.editorconfig's utf-8-bom for PowerShell files:
+# install.ps1 is fetched via `irm | iex` and must stay ASCII-only without a BOM.
+[install.ps1]
+charset = utf-8
+end_of_line = crlf
