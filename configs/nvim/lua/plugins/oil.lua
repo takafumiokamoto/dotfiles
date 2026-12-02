@@ -1,7 +1,6 @@
 return {
     "stevearc/oil.nvim",
     dependencies = {
-        { "nvim-mini/mini.icons", opts = {} },
         { "nvim-tree/nvim-web-devicons", opts = {} },
     },
     lazy = false,

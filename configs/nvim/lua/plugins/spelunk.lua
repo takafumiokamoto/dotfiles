@@ -1,9 +1,7 @@
 return {
     {
         "EvWilson/spelunk.nvim",
-        dependencies = {
-            "ibhagwan/fzf-lua",
-        },
+        event = "VeryLazy",
         config = function()
             require("spelunk").setup({
                 base_mappings = {

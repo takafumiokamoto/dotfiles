@@ -7,7 +7,7 @@ end, { desc = "Paste from Clipboard" })
 vim.keymap.set({ "n", "v", "i" }, "<D-a>", "<Esc>ggVG", { desc = "Select All" })
 vim.g.neovide_fullscreen = false
 local normal_hl = vim.api.nvim_get_hl(0, { name = "Normal" })
-local main_color = normal_hl.bg and string.format("%x", normal_hl.bg) or "282c34"
+local main_color = normal_hl.bg and string.format("#%06x", normal_hl.bg) or "#282c34"
 vim.g.neovide_hide_mouse_when_typing = true
 vim.g.neovide_title_background_color = main_color
 --vim.g.neovide_title_text_color = "white"
