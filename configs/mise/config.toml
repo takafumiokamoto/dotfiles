@@ -123,9 +123,10 @@ adr-tools = "latest"
 "~/.claude/settings.json/shared" = { source = "../claude/settings.json", merge = true }
 "~/.claude/skills/english-proofreading" = { source = "../agents/skills/english-proofreading", mode = "symlink" }
 "~/.agents/skills/english-proofreading" = { source = "../agents/skills/english-proofreading", mode = "symlink" }
+# Not scoped to macOS: mise ignores a merge entry that has `variants`.
+"~/.docker/config.json/shared" = { source = "../docker/config.json", merge = true }
 
 # macos
-"~/.docker/config.json/shared" = { source = "../docker/config.json", merge = true, variants = [{ os = "macos" }] }
 "~/.config/karabiner" = { source = "../karabiner", mode = "symlink", variants = [{ os = "macos" }] }
 "~/.config/amethyst" = { source = "../amethyst", mode = "symlink", variants = [{ os = "macos" }] }
 "~/.config/aerospace" = { source = "../aerospace", mode = "symlink", variants = [{ os = "macos" }] }

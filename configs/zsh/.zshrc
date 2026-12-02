@@ -7,9 +7,13 @@ fi
 HISTFILE="$HOME/.zsh_history"
 HISTSIZE=50000
 SAVEHIST=50000
+setopt inc_append_history hist_ignore_dups hist_ignore_space
 
 bindkey -e
 source "$HOME/.aliases.zsh"
+
+autoload -Uz compinit
+compinit
 
 if command -v fzf >/dev/null 2>&1; then
     source <(fzf --zsh)
