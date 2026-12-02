@@ -1481,12 +1481,6 @@ aube = { path = "locks/npm-pyright/1.1.414", digest = "sha256:58032e2124416f784f
 backend = "npm:pyright"
 specifiers = ["latest"]
 
-[[tools."npm:vscode-json-languageserver"]]
-version = "1.3.4"
-aube = { path = "locks/npm-vscode-json-languageserver/1.3.4", digest = "sha256:e64093dccdbe41bf4e07082523391cdce44510d995a2206433053b76a6bc4083" }
-backend = "npm:vscode-json-languageserver"
-specifiers = ["latest"]
-
 [[tools."npm:vscode-langservers-extracted"]]
 version = "4.10.0"
 aube = { path = "locks/npm-vscode-langservers-extracted/4.10.0", digest = "sha256:fbfdd1fd6e73afc902b24aa6d3cb5cd8021b69f823716f6a8379ede359e32ee1" }
