@@ -109,6 +109,7 @@ adr-tools = "latest"
 # unix
 "~/.config/kitty" = { source = "../kitty", mode = "symlink", variants = [{ os = "unix" }] }
 "~/.zshenv" = { source = "../zsh/.zshenv", mode = "symlink", variants = [{ os = "unix" }] }
+"~/.zshenv.local" = { content = "", create_if_missing = true, variants = [{ os = "unix" }] }
 "~/.zprofile" = { source = "../zsh/.zprofile", mode = "symlink", variants = [{ os = "unix" }] }
 "~/.zshrc" = { source = "../zsh/.zshrc", mode = "symlink", variants = [{ os = "unix" }] }
 "~/.aliases.zsh" = { source = "../zsh/.aliases.zsh", mode = "symlink", variants = [
