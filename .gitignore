@@ -6,3 +6,4 @@
 .env
 # karabiner
 configs/karabiner/automatic_backups/
+nvim.log

@@ -4,12 +4,9 @@ return {
         "saghen/blink.lib",
         "rafamadriz/friendly-snippets",
     },
-    build = {
-        "cargo build --release",
-        function()
-            require("blink.cmp").build():pwait()
-        end,
-    },
+    build = function()
+        require("blink.cmp").build():wait()
+    end,
 
     opts = {
         keymap = {
