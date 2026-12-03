@@ -1,3 +1,13 @@
+[bootstrap.files."/etc/pam.d/sudo_local"]
+os = ["macos"]
+content = """
+# sudo with Touch ID
+auth       sufficient     pam_tid.so
+"""
+mode = "0444"
+owner = "root"
+group = "wheel"
+
 [bootstrap.settings.macos.dock]
 autohide = true
 show_recents = false
@@ -21,6 +31,14 @@ tap_to_click = true
 
 [bootstrap.settings.macos.defaults."com.apple.finder"]
 FXDefaultSearchScope = "SCcf"
+FXRemoveOldTrashItems = true
+
+[bootstrap.settings.macos.defaults."com.apple.desktopservices"]
+DSDontWriteNetworkStores = true
+DSDontWriteUSBStores = true
+
+[bootstrap.settings.macos.defaults."com.apple.screencapture"]
+disable-shadow = true
 
 [bootstrap.settings.macos.defaults."com.apple.WindowManager"]
 StandardHideDesktopIcons = true
@@ -32,3 +50,5 @@ AppleInterfaceStyle = "Dark"
 "com.apple.sound.uiaudio.enabled" = 0
 AppleAccentColor = -1
 AppleShowAllExtensions = true
+NSWindowShouldDragOnGesture = true
+AppleKeyboardUIMode = 2
