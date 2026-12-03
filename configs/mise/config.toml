@@ -18,31 +18,6 @@ minimum_release_age_excludes = ["core:*"]
 [bootstrap.user]
 login_shell = "zsh"
 
-### MacOS defaults ###
-[bootstrap.macos.dock]
-autohide = true
-show_recents = false
-orientation = "right"
-tilesize = 40
-
-[bootstrap.macos.finder]
-show_all_files = true
-show_pathbar = true
-preferred_view_style = "list"
-
-[bootstrap.macos.keyboard]
-key_repeat = 3
-initial_key_repeat = 30
-press_and_hold = false
-fn_state = true
-
-[bootstrap.macos.trackpad]
-tap_to_click = true
-
-[bootstrap.macos.defaults.NSGlobalDomain]
-AppleAccentColor = 1
-### MacOS defaults ###
-
 [tools]
 # Go
 go = "latest"
@@ -137,7 +112,6 @@ adr-tools = "latest"
 "~/.zprofile" = { source = "../zsh/.zprofile", mode = "symlink", variants = [{ os = "unix" }] }
 "~/.zshrc" = { source = "../zsh/.zshrc", mode = "symlink", variants = [{ os = "unix" }] }
 "~/.aliases.zsh" = { source = "../zsh/.aliases.zsh", mode = "symlink", variants = [
-    { os = "unix" },
+  { os = "unix" },
 ] }
 "~/.hushlogin" = { source = "../zsh/.hushlogin", mode = "symlink", variants = [{ os = "unix" }] }
-

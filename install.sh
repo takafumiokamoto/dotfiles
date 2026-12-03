@@ -5,7 +5,6 @@ set -euo pipefail
 main() {
     local repo=https://github.com/takafumiokamoto/dotfiles.git
     local project_root="${DOTFILES_DIR:-$HOME/dotfiles}"
-    local mise_config="$project_root/configs/mise/config.toml"
     local mise_bin
 
     if [[ "$(uname -s)" == "Darwin" ]]; then
@@ -50,7 +49,9 @@ main() {
         mise_bin="${HOME}/.local/bin/mise"
     fi
 
-    export MISE_GLOBAL_CONFIG_FILE="$mise_config"
+    # ~/.config/mise のリンクはまだ無いので、conf.d/ ごとリポジトリから読ませる。
+    # MISE_GLOBAL_CONFIG_FILE だと conf.d/ の [bootstrap] が無視される。
+    export MISE_CONFIG_DIR="$project_root/configs/mise"
 
     "$mise_bin" bootstrap --yes --force-dotfiles
 
