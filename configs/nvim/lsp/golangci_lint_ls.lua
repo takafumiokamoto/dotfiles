@@ -28,6 +28,8 @@ return {
             "--output.sarif.path=",
             -- the server ignores the output when the exit code is 0
             "--issues-exit-code=1",
+            -- files guarded by these build tags are skipped otherwise; keep in sync with gopls.lua
+            "--build-tags=e2e,integration",
         },
     },
 }
