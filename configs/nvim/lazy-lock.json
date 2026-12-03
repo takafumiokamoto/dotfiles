@@ -17,12 +17,10 @@
   "nvim-material-icon": { "branch": "main", "commit": "5e75c5e631cba8f0001f189af9d0d9beb5276501" },
   "nvim-nio": { "branch": "master", "commit": "edcc181a875301dd21840189aa2f2f9ad69fc172" },
   "nvim-ts-autotag": { "branch": "main", "commit": "d7220b55e16ed3c04e88086256def5d282429493" },
-  "nvim-web-devicons": { "branch": "master", "commit": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c" },
   "oil.nvim": { "branch": "master", "commit": "b01b38ee78db96404c139f6c8f50a44be55fe66e" },
   "snacks.nvim": { "branch": "main", "commit": "882c996cf28183f4d63640de0b4c02ec886d01f2" },
   "spelunk.nvim": { "branch": "main", "commit": "d951385cdf704ed3185152894f80445147e517f0" },
   "tree-sitter-manager.nvim": { "branch": "main", "commit": "81d83444d3ad56f613b70510a54313b44963a868" },
   "trouble.nvim": { "branch": "main", "commit": "bd67efe408d4816e25e8491cc5ad4088e708a69a" },
-  "vesper.nvim": { "branch": "main", "commit": "1717b1ad657c94bec3fc2bdebb0c55452d9fe46d" },
   "vim-afterglow": { "branch": "master", "commit": "fe3a0c4d2acf13ed6f7f0f1fede0a2570f13b06e" }
 }

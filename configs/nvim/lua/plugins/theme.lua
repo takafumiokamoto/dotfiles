@@ -12,16 +12,6 @@ return {
         lazy = true,
     },
     {
-        "datsfilipe/vesper.nvim",
-        lazy = true,
-        config = function()
-            require("vesper").setup({
-                overrides = {},
-                palette_overrides = {},
-            })
-        end,
-    },
-    {
         "ramojus/mellifluous.nvim",
         lazy = false,
         priority = 1000,
