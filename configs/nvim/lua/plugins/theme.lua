@@ -20,8 +20,8 @@ return {
                 color_overrides = {
                     dark = {
                         bg = function()
-                            return require("mellifluous.color").new("#202224")
-                            --return require("mellifluous.color").new("#1a1a1a")
+                            --return require("mellifluous.color").new("#202224")
+                            return require("mellifluous.color").new("#1a1a1a")
                         end,
                     },
                 },

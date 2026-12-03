@@ -1,0 +1,34 @@
+[bootstrap.settings.macos.dock]
+autohide = true
+show_recents = false
+orientation = "right"
+tilesize = 40
+apps = []
+
+[bootstrap.settings.macos.finder]
+show_all_files = true
+show_pathbar = true
+preferred_view_style = "list"
+
+[bootstrap.settings.macos.keyboard]
+key_repeat = 3
+initial_key_repeat = 30
+press_and_hold = false
+fn_state = true
+
+[bootstrap.settings.macos.trackpad]
+tap_to_click = true
+
+[bootstrap.settings.macos.defaults."com.apple.finder"]
+FXDefaultSearchScope = "SCcf"
+
+[bootstrap.settings.macos.defaults."com.apple.WindowManager"]
+StandardHideDesktopIcons = true
+StandardHideWidgets = true
+
+[bootstrap.settings.macos.defaults.NSGlobalDomain]
+AppleInterfaceStyle = "Dark"
+"com.apple.sound.beep.volume" = 0.0
+"com.apple.sound.uiaudio.enabled" = 0
+AppleAccentColor = -1
+AppleShowAllExtensions = true
