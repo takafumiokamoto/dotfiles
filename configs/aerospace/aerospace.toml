@@ -151,8 +151,8 @@ alt-comma = 'layout accordion horizontal vertical'
 
 # See: https://nikitabobko.github.io/AeroSpace/commands#focus
 alt-h = 'focus --wrap-around left'
-alt-j = 'focus down'
-alt-k = 'focus up'
+alt-j = 'focus --wrap-around down'
+alt-k = 'focus --wrap-around up'
 alt-l = 'focus --wrap-around right'
 
 # swap

@@ -1,8 +1,6 @@
 return {
     "stevearc/oil.nvim",
-    dependencies = {
-        { "nvim-tree/nvim-web-devicons", opts = {} },
-    },
+    dependencies = { "DaikyXendo/nvim-material-icon" },
     lazy = false,
     config = function()
         require("oil").setup({

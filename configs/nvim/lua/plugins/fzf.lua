@@ -6,7 +6,7 @@ end
 
 return {
     "ibhagwan/fzf-lua",
-    dependencies = { "nvim-tree/nvim-web-devicons" },
+    dependencies = { "DaikyXendo/nvim-material-icon" },
     cmd = "FzfLua",
     keys = {
         { "<leader>ff", fzf("files"), desc = "Find Files" },
