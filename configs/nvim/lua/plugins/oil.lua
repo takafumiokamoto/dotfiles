@@ -24,7 +24,7 @@ return {
                 max_height = 0.8,
                 border = nil,
                 win_options = {
-                    winblend = 1,
+                    winblend = 0,
                 },
             },
         })

@@ -8,6 +8,7 @@ cask "font-symbols-only-nerd-font"
 brew "neovim"
 cask "neovide-app"
 cask "kitty"
+cask "rex-app"
 tap "FelixKratz/formulae"
 brew "FelixKratz/formulae/borders", trusted: true
 cask "nikitabobko/tap/aerospace", trusted: true
