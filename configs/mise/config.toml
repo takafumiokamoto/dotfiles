@@ -76,7 +76,6 @@ starship = "latest"
 gh = "latest"
 aws-cli = { version = "latest", symlink_bins = "true", os = ["linux", "macos"] }
 task = "latest"
-herdr = "latest"
 
 # AI
 codex = { version = "latest", minimum_release_age = "0d" }
@@ -89,7 +88,6 @@ adr-tools = "latest"
 "~/.config/wezterm" = { source = "../wezterm", mode = "symlink" }
 "~/.config/neovide" = { source = "../neovide", mode = "symlink" }
 "~/.config/starship" = { source = "../starship", mode = "symlink" }
-"~/.config/herdr/config.toml" = { source = "../herdr/config.toml", mode = "symlink" }
 "~/.clang-format" = { source = "../clang-format/.clang-format", mode = "symlink" }
 "~/.editorconfig" = { source = "../editorconfig/.editorconfig", mode = "symlink" }
 "~/.config/git/ignore" = { source = "../git/ignore", mode = "symlink" }
@@ -103,7 +101,6 @@ adr-tools = "latest"
 
 # macos
 "~/.config/karabiner" = { source = "../karabiner", mode = "symlink", variants = [{ os = "macos" }] }
-"~/.config/amethyst" = { source = "../amethyst", mode = "symlink", variants = [{ os = "macos" }] }
 "~/.config/aerospace" = { source = "../aerospace", mode = "symlink", variants = [{ os = "macos" }] }
 
 # unix

@@ -4,3 +4,4 @@
 configs/mise/mise.lock linguist-generated
 configs/mise/locks/** linguist-generated
 configs/nvim/lazy-lock.json linguist-generated
+archive/*.patch -text linguist-generated
