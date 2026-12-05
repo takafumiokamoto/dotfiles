@@ -52,3 +52,18 @@ AppleAccentColor = -1
 AppleShowAllExtensions = true
 NSWindowShouldDragOnGesture = true
 AppleKeyboardUIMode = 2
+
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "com.apple.screensaver"
+key = "idleTime"
+host = "current"
+value = 0
+
+[bootstrap.settings.macos.expect]
+screen_lock = true
+
+[tasks.bootstrap]
+run = [
+  "sudo pmset -c sleep 0 displaysleep 10",
+  "osascript -e 'set volume alert volume 0'",
+]
