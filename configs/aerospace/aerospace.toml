@@ -12,9 +12,9 @@ after-startup-command = [
   'workspace U',
 ]
 
-# on-window-detected = [
-#   { if = 'test %{app-bundle-id} = com.coteditor.CotEditor', run = ['layout floating'] },
-# ]
+# Rex disables its traffic-light buttons, so AeroSpace's dialog heuristic
+# treats its windows as dialogs and floats them. Force them into tiling.
+on-window-detected = [{ if.app-id = 'com.superlogical.rex', run = ['layout tiling'] }]
 
 # Start AeroSpace at login
 start-at-login = true
