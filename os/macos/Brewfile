@@ -14,3 +14,4 @@ brew "FelixKratz/formulae/borders", trusted: true
 cask "nikitabobko/tap/aerospace", trusted: true
 cask "zen"
 cask "coteditor"
+cask "maccy"

@@ -44,6 +44,11 @@ disable-shadow = true
 StandardHideDesktopIcons = true
 StandardHideWidgets = true
 
+[bootstrap.settings.macos.defaults."org.p0deje.Maccy"]
+# Hyper (⌘⌃⌥⇧) + V: kVK_ANSI_V=9, cmd(256)+shift(512)+option(2048)+control(4096)=6912
+KeyboardShortcuts_popup = '{"carbonKeyCode":9,"carbonModifiers":6912}'
+showInStatusBar = false
+
 [bootstrap.settings.macos.defaults.NSGlobalDomain]
 AppleInterfaceStyle = "Dark"
 "com.apple.sound.beep.volume" = 0.0
