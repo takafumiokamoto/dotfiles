@@ -68,7 +68,4 @@ value = 0
 apps = ["/Applications/Maccy.app"]
 
 [tasks.bootstrap]
-run = [
-  "sudo pmset -c sleep 0 displaysleep 10",
-  "osascript -e 'set volume alert volume 0'",
-]
+run = ["sudo pmset -c sleep 0 displaysleep 10", "osascript -e 'set volume alert volume 0'"]
