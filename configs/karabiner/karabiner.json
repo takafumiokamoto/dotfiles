@@ -35,12 +35,12 @@
                         ]
                     },
                     {
-                        "description": "Hyper + 数字 → アプリ起動",
+                        "description": "Hyper + A/S/D/F → アプリ起動",
                         "manipulators": [
                             {
-                                "description": "Hyper + 1 → kitty",
+                                "description": "Hyper + A → Rex",
                                 "from": {
-                                    "key_code": "1",
+                                    "key_code": "a",
                                     "modifiers": {
                                         "mandatory": ["command", "control", "option", "shift"]
                                     }
@@ -49,7 +49,7 @@
                                     {
                                         "software_function": {
                                             "open_application": {
-                                                "bundle_identifier": "net.kovidgoyal.kitty"
+                                                "bundle_identifier": "com.superlogical.rex"
                                             }
                                         }
                                     }
@@ -57,9 +57,9 @@
                                 "type": "basic"
                             },
                             {
-                                "description": "Hyper + 2 → Neovide",
+                                "description": "Hyper + S → Neovide",
                                 "from": {
-                                    "key_code": "2",
+                                    "key_code": "s",
                                     "modifiers": {
                                         "mandatory": ["command", "control", "option", "shift"]
                                     }
@@ -76,9 +76,9 @@
                                 "type": "basic"
                             },
                             {
-                                "description": "Hyper + 3 → Zen Browser",
+                                "description": "Hyper + D → Zen Browser",
                                 "from": {
-                                    "key_code": "3",
+                                    "key_code": "d",
                                     "modifiers": {
                                         "mandatory": ["command", "control", "option", "shift"]
                                     }
@@ -95,9 +95,9 @@
                                 "type": "basic"
                             },
                             {
-                                "description": "Hyper + 4 → CotEditor",
+                                "description": "Hyper + F → CotEditor",
                                 "from": {
-                                    "key_code": "4",
+                                    "key_code": "f",
                                     "modifiers": {
                                         "mandatory": ["command", "control", "option", "shift"]
                                     }
@@ -112,6 +112,27 @@
                                     }
                                 ],
                                 "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "Hyper + R → 選択範囲のスクリーンショットをクリップボードにコピー",
+                        "manipulators": [
+                            {
+                                "type": "basic",
+                                "from": {
+                                    "key_code": "r",
+                                    "modifiers": {
+                                        "mandatory": ["command", "control", "option", "shift"]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "key_code": "4",
+                                        "modifiers": ["left_control", "left_shift", "left_command"],
+                                        "repeat": false
+                                    }
+                                ]
                             }
                         ]
                     },
