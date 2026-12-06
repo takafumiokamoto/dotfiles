@@ -26,7 +26,6 @@ fi
 if autosuggestions_script=$(mise -C "$HOME" which --tool=http:zsh-autosuggestions zsh-autosuggestions.zsh 2>/dev/null); then
     ZSH_AUTOSUGGEST_STRATEGY=(history completion)
     source "$autosuggestions_script"
-    bindkey '^Y' autosuggest-accept
 fi
 unset autosuggestions_script
 
