@@ -1314,6 +1314,35 @@ checksum_source = "mise-versions"
 url = "https://github.com/nametake/golangci-lint-langserver/releases/download/v0.0.12/golangci-lint-langserver_Windows_x86_64.zip"
 url_api = "https://api.github.com/repos/nametake/golangci-lint-langserver/releases/assets/360564698"
 
+[[tools."http:zsh-autosuggestions"]]
+version = "0.7.1"
+backend = "http:zsh-autosuggestions"
+specifiers = ["latest"]
+
+[tools."http:zsh-autosuggestions"."platforms.linux-arm64"]
+checksum = "sha256:eec7ba8f7a71414ace0ea0fab0908d005b24cf65d83b169c0ff97815d3cfc51a"
+url = "https://raw.githubusercontent.com/zsh-users/zsh-autosuggestions/v0.7.1/zsh-autosuggestions.zsh"
+
+[tools."http:zsh-autosuggestions"."platforms.linux-arm64-musl"]
+checksum = "sha256:eec7ba8f7a71414ace0ea0fab0908d005b24cf65d83b169c0ff97815d3cfc51a"
+url = "https://raw.githubusercontent.com/zsh-users/zsh-autosuggestions/v0.7.1/zsh-autosuggestions.zsh"
+
+[tools."http:zsh-autosuggestions"."platforms.linux-x64"]
+checksum = "sha256:eec7ba8f7a71414ace0ea0fab0908d005b24cf65d83b169c0ff97815d3cfc51a"
+url = "https://raw.githubusercontent.com/zsh-users/zsh-autosuggestions/v0.7.1/zsh-autosuggestions.zsh"
+
+[tools."http:zsh-autosuggestions"."platforms.linux-x64-musl"]
+checksum = "sha256:eec7ba8f7a71414ace0ea0fab0908d005b24cf65d83b169c0ff97815d3cfc51a"
+url = "https://raw.githubusercontent.com/zsh-users/zsh-autosuggestions/v0.7.1/zsh-autosuggestions.zsh"
+
+[tools."http:zsh-autosuggestions"."platforms.macos-arm64"]
+checksum = "blake3:949f361e0349671a0ce599c308bf2cbe1bee6185c6d22398e7435ec19c7b2653"
+url = "https://raw.githubusercontent.com/zsh-users/zsh-autosuggestions/v0.7.1/zsh-autosuggestions.zsh"
+
+[tools."http:zsh-autosuggestions"."platforms.macos-x64"]
+checksum = "sha256:eec7ba8f7a71414ace0ea0fab0908d005b24cf65d83b169c0ff97815d3cfc51a"
+url = "https://raw.githubusercontent.com/zsh-users/zsh-autosuggestions/v0.7.1/zsh-autosuggestions.zsh"
+
 [[tools.lua-language-server]]
 version = "3.19.2"
 backend = "aqua:LuaLS/lua-language-server"

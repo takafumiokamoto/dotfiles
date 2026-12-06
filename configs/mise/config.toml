@@ -5,6 +5,7 @@ minimum_release_age_excludes = [
   "core:*",
   "codex",
   "claude",
+  "http:zsh-autosuggestions",
 ]
 
 [bootstrap.packages]
@@ -85,6 +86,14 @@ task = "latest"
 codex = "latest"
 claude = "latest"
 adr-tools = "latest"
+
+[tools."http:zsh-autosuggestions"]
+version = "latest"
+os = ["linux", "macos"]
+url = "https://raw.githubusercontent.com/zsh-users/zsh-autosuggestions/v{{ version }}/zsh-autosuggestions.zsh"
+version_list_url = "https://api.github.com/repos/zsh-users/zsh-autosuggestions/tags"
+version_order = "semver"
+bin = "zsh-autosuggestions.zsh"
 
 [dotfiles]
 "~/.config/mise" = { source = ".", mode = "symlink" }
