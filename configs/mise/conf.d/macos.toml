@@ -64,8 +64,8 @@ key = "idleTime"
 host = "current"
 value = 0
 
-[bootstrap.settings.macos.expect]
-screen_lock = true
+[bootstrap.settings.macos.login_items]
+apps = ["/Applications/Maccy.app"]
 
 [tasks.bootstrap]
 run = [
