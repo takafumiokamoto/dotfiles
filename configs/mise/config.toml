@@ -4,16 +4,10 @@ lockfile = true
 minimum_release_age_excludes = ["core:*", "codex", "claude", "http:zsh-autosuggestions"]
 
 [bootstrap.packages]
-"apk:zsh" = "latest"
 "apt:zsh" = "latest"
-"dnf:zsh" = "latest"
-"pacman:zsh" = "latest"
 
 # C compiler
-"apk:build-base" = "latest"
 "apt:build-essential" = "latest"
-"dnf:gcc" = "latest"
-"pacman:gcc" = "latest"
 
 [bootstrap.user]
 login_shell = "zsh"
@@ -112,10 +106,10 @@ bin = "zsh-autosuggestions.zsh"
 # macos
 "~/.config/karabiner" = { source = "../karabiner", mode = "symlink", variants = [{ os = "macos" }] }
 "~/.config/aerospace" = { source = "../aerospace", mode = "symlink", variants = [{ os = "macos" }] }
+"~/.config/kitty" = { source = "../kitty", mode = "symlink", variants = [{ os = "macos" }] }
+"~/.config/rex" = { source = "../rex", mode = "symlink", variants = [{ os = "macos" }] }
 
 # unix
-"~/.config/kitty" = { source = "../kitty", mode = "symlink", variants = [{ os = "unix" }] }
-"~/.config/rex" = { source = "../rex", mode = "symlink", variants = [{ os = "unix" }] }
 "~/.zshenv" = { source = "../zsh/.zshenv", mode = "symlink", variants = [{ os = "unix" }] }
 "~/.zshenv.local" = { content = "", create_if_missing = true, variants = [{ os = "unix" }] }
 "~/.zshrc.local" = { content = "", create_if_missing = true, variants = [{ os = "unix" }] }

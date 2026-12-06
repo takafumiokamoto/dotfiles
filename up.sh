@@ -7,8 +7,6 @@ if [[ "$(uname -s)" == "Darwin" ]]; then
 elif command -v apt >/dev/null 2>&1; then
     sudo apt -y update
     sudo apt -y upgrade
-elif command -v pacman >/dev/null 2>&1; then
-    sudo pacman -Syu --noconfirm
 fi
 
 # パッケージマネージャで入れた mise は self-update がエラーになる(上の更新に含まれる)。
