@@ -18,5 +18,5 @@ background = #1a1a1a
 foreground = #d0d0d0
 cursor-color = #d0d0d0
 cursor-text = #151515
-selection-background = #303030
-selection-foreground = #d0d0d0
+selection-background = #eecb8b
+selection-foreground = #232323
