@@ -1,6 +1,37 @@
 return {
     "folke/trouble.nvim",
-    opts = {},
+    opts = {
+        modes = {
+            symbols = {
+                groups = {
+                    { "filename", format = "{file_icon} {filename} {count}" },
+                    { "kind", format = "{kind_icon} {kind} {count}" },
+                },
+                sort = { "filename", "kind", "pos" },
+                filter = {
+                    any = {
+                        kind = {
+                            "Class",
+                            "Constant",
+                            "Constructor",
+                            "Enum",
+                            "Field",
+                            "Function",
+                            "Interface",
+                            "Method",
+                            "Module",
+                            "Namespace",
+                            "Package",
+                            "Property",
+                            "Struct",
+                            "Trait",
+                            "Variable",
+                        },
+                    },
+                },
+            },
+        },
+    },
     cmd = "Trouble",
     keys = {
         {
