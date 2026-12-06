@@ -108,6 +108,7 @@ bin = "zsh-autosuggestions.zsh"
 "~/.gitconfig" = { content = "", create_if_missing = true }
 "~/ask/AGENTS.md" = { source = "../ask/AGENTS.md", mode = "symlink" }
 "~/.claude/settings.json/shared" = { source = "../claude/settings.json", merge = true }
+"~/.codex/config.toml/shared" = { source = "../codex/config.toml", merge = true }
 "~/.claude/skills/english-proofreading" = { source = "../agents/skills/english-proofreading", mode = "symlink" }
 "~/.agents/skills/english-proofreading" = { source = "../agents/skills/english-proofreading", mode = "symlink" }
 # Not scoped to macOS: mise ignores a merge entry that has `variants`.
