@@ -104,7 +104,8 @@ bin = "zsh-autosuggestions.zsh"
 "~/.clang-format" = { source = "../clang-format/.clang-format", mode = "symlink" }
 "~/.editorconfig" = { source = "../editorconfig/.editorconfig", mode = "symlink" }
 "~/.config/git/ignore" = { source = "../git/ignore", mode = "symlink" }
-"~/.gitconfig" = { source = "../git/.gitconfig", mode = "copy", create_if_missing = true }
+"~/.config/git/config" = { source = "../git/config", mode = "symlink" }
+"~/.gitconfig" = { content = "", create_if_missing = true }
 "~/ask/AGENTS.md" = { source = "../ask/AGENTS.md", mode = "symlink" }
 "~/.claude/settings.json/shared" = { source = "../claude/settings.json", merge = true }
 "~/.claude/skills/english-proofreading" = { source = "../agents/skills/english-proofreading", mode = "symlink" }
