@@ -8,7 +8,7 @@ return {
                 version = "LuaJIT",
             },
             diagnostics = {
-                globals = { "vim", "Snacks", "hs" },
+                globals = { "vim", "Snacks", "hs", "rex" },
             },
             workspace = {
                 checkThirdParty = false,

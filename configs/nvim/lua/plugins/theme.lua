@@ -4,7 +4,7 @@ return {
         lazy = true,
         config = function()
             -- Override the palette's background (default: #282c34)
-            require("doom-one.colors").dark.bg = "#202224"
+            require("doom-one.colors").dark.bg = "#1a1a1a"
         end,
     },
     {
