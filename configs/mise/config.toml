@@ -1,7 +1,11 @@
 [settings]
 experimental = true
 lockfile = true
-minimum_release_age_excludes = ["core:*"]
+minimum_release_age_excludes = [
+  "core:*",
+  "codex",
+  "claude",
+]
 
 [bootstrap.packages]
 "apk:zsh" = "latest"
@@ -78,8 +82,8 @@ aws-cli = { version = "latest", symlink_bins = "true", os = ["linux", "macos"] }
 task = "latest"
 
 # AI
-codex = { version = "latest", minimum_release_age = "0d" }
-claude = { version = "latest", minimum_release_age = "0d" }
+codex = "latest"
+claude = "latest"
 adr-tools = "latest"
 
 [dotfiles]
