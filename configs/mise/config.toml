@@ -68,7 +68,7 @@ fzf = "latest"
 ripgrep = "latest"
 starship = "latest"
 gh = "latest"
-aws-cli = { version = "latest", symlink_bins = "true", os = ["linux", "macos"] }
+aws-cli = { version = "latest", symlink_bins = "true" }
 task = "latest"
 
 # AI
@@ -78,7 +78,6 @@ adr-tools = "latest"
 
 [tools."http:zsh-autosuggestions"]
 version = "latest"
-os = ["linux", "macos"]
 url = "https://raw.githubusercontent.com/zsh-users/zsh-autosuggestions/v{{ version }}/zsh-autosuggestions.zsh"
 version_list_url = "https://api.github.com/repos/zsh-users/zsh-autosuggestions/tags"
 version_order = "semver"
@@ -87,8 +86,6 @@ bin = "zsh-autosuggestions.zsh"
 [dotfiles]
 "~/.config/mise" = { source = ".", mode = "symlink" }
 "~/.config/nvim" = { source = "../nvim", mode = "symlink" }
-"~/.config/wezterm" = { source = "../wezterm", mode = "symlink" }
-"~/.config/neovide" = { source = "../neovide", mode = "symlink" }
 "~/.config/starship" = { source = "../starship", mode = "symlink" }
 "~/.clang-format" = { source = "../clang-format/.clang-format", mode = "symlink" }
 "~/.editorconfig" = { source = "../editorconfig/.editorconfig", mode = "symlink" }
@@ -108,14 +105,13 @@ bin = "zsh-autosuggestions.zsh"
 "~/.config/aerospace" = { source = "../aerospace", mode = "symlink", variants = [{ os = "macos" }] }
 "~/.config/kitty" = { source = "../kitty", mode = "symlink", variants = [{ os = "macos" }] }
 "~/.config/rex" = { source = "../rex", mode = "symlink", variants = [{ os = "macos" }] }
+"~/.config/neovide" = { source = "../neovide", mode = "symlink", variants = [{ os = "macos" }] }
 
-# unix
-"~/.zshenv" = { source = "../zsh/.zshenv", mode = "symlink", variants = [{ os = "unix" }] }
-"~/.zshenv.local" = { content = "", create_if_missing = true, variants = [{ os = "unix" }] }
-"~/.zshrc.local" = { content = "", create_if_missing = true, variants = [{ os = "unix" }] }
-"~/.zprofile" = { source = "../zsh/.zprofile", mode = "symlink", variants = [{ os = "unix" }] }
-"~/.zshrc" = { source = "../zsh/.zshrc", mode = "symlink", variants = [{ os = "unix" }] }
-"~/.aliases.zsh" = { source = "../zsh/.aliases.zsh", mode = "symlink", variants = [
-  { os = "unix" },
-] }
-"~/.hushlogin" = { source = "../zsh/.hushlogin", mode = "symlink", variants = [{ os = "unix" }] }
+# zsh
+"~/.zshenv" = { source = "../zsh/.zshenv", mode = "symlink" }
+"~/.zshenv.local" = { content = "", create_if_missing = true }
+"~/.zshrc.local" = { content = "", create_if_missing = true }
+"~/.zprofile" = { source = "../zsh/.zprofile", mode = "symlink" }
+"~/.zshrc" = { source = "../zsh/.zshrc", mode = "symlink" }
+"~/.aliases.zsh" = { source = "../zsh/.aliases.zsh", mode = "symlink" }
+"~/.hushlogin" = { source = "../zsh/.hushlogin", mode = "symlink" }

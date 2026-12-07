@@ -33,4 +33,4 @@ vim.opt.titlestring = "nvim"
 vim.opt.laststatus = 0
 vim.opt.splitbelow = true
 
-vim.filetype.add({ extension = { tf = "terraform", winget = "yaml" } })
+vim.filetype.add({ extension = { tf = "terraform" } })

@@ -17,7 +17,7 @@ argument-hint: "<name>"
 - **関連変更をすべて 1 つのパッチに含める**:
   - `configs/<name>/` 配下の設定ファイル
   - `configs/mise/config.toml`（`[tools]`, `[dotfiles]` 等）
-  - `configs/mise/conf.d/*.toml`、`os/macos/Brewfile`、`os/windows/*.winget`、シェル設定など、そのツールに紐づく記述
+  - `configs/mise/conf.d/*.toml`、`os/macos/Brewfile`、シェル設定など、そのツールに紐づく記述
 - **ヘッダ形式**: 先頭に日付と復元コマンドを記載し、空行を 1 行入れる。
 
 ```text

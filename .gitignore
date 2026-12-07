@@ -1,7 +1,5 @@
 # MAC
 .DS_Store
-# fonts
-*.ttf
 # env
 .env
 # karabiner
