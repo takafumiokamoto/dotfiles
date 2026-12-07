@@ -47,6 +47,10 @@ StandardHideWidgets = true
 [bootstrap.settings.macos.defaults."org.p0deje.Maccy"]
 # Hyper (⌘⌃⌥⇧) + V: kVK_ANSI_V=9, cmd(256)+shift(512)+option(2048)+control(4096)=6912
 KeyboardShortcuts_popup = '{"carbonKeyCode":9,"carbonModifiers":6912}'
+# ⌘⌥P: kVK_ANSI_P=35, cmd(256)+option(2048)=2304 (avoid AeroSpace alt-p conflict)
+KeyboardShortcuts_pin = '{"carbonKeyCode":35,"carbonModifiers":2304}'
+popupPosition = "center"
+searchMode = "fuzzy"
 showInStatusBar = false
 
 [bootstrap.settings.macos.defaults.NSGlobalDomain]
