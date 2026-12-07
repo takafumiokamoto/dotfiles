@@ -29,10 +29,10 @@ vim.keymap.set("n", "<leader>tf", "<cmd>tab split<CR>", { desc = "Open current b
 vim.keymap.set("n", "<leader>v", "<C-w>v", { desc = "Split window vertically" })
 vim.keymap.set("n", "<leader>h", "<C-w>s", { desc = "Split window horizontally" })
 vim.keymap.set("n", "<leader>se", "<C-w>=", { desc = "Make splits equal size" })
-vim.keymap.set("n", "<Right>", "<C-w><")
-vim.keymap.set("n", "<Left>", "<C-w>>")
-vim.keymap.set("n", "<Up>", "<C-w>+")
-vim.keymap.set("n", "<Down>", "<C-w>-")
+vim.keymap.set("n", "<Right>", "<C-w><", { desc = "Decrease window width" })
+vim.keymap.set("n", "<Left>", "<C-w>>", { desc = "Increase window width" })
+vim.keymap.set("n", "<Up>", "<C-w>+", { desc = "Increase window height" })
+vim.keymap.set("n", "<Down>", "<C-w>-", { desc = "Decrease window height" })
 vim.keymap.set("n", "<leader>sx", "<cmd>close<CR>", { desc = "Close current split" })
 
 --buffer
@@ -40,8 +40,7 @@ vim.keymap.set("n", "<S-l>", "<cmd>bnext<CR>", { desc = "Go to next buffer" })
 vim.keymap.set("n", "<S-h>", "<cmd>bprevious<CR>", { desc = "Go to previous buffer" })
 
 --miscellaneous
-vim.keymap.set("i", "jk", "<ESC>", { desc = "" })
-vim.keymap.set("n", "<leader>nh", ":nohl<CR>", { desc = "clear search highlights" })
+vim.keymap.set("i", "jk", "<ESC>", { desc = "Exit insert mode" })
 vim.keymap.set("n", "<leader>+", "<C-a>", { desc = "Increment number" })
 vim.keymap.set("n", "<leader>-", "<C-x>", { desc = "Decrement number" })
 vim.keymap.set("x", "<", "<gv", { desc = "Outdent lines" })

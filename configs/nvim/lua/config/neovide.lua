@@ -1,6 +1,6 @@
 vim.opt.linespace = -1
-vim.keymap.set({ "n", "v" }, "<D-v>", [["+p]])
-vim.keymap.set({ "i", "c" }, "<D-v>", "<C-r>+")
+vim.keymap.set({ "n", "v" }, "<D-v>", [["+p]], { desc = "Paste from Clipboard" })
+vim.keymap.set({ "i", "c" }, "<D-v>", "<C-r>+", { desc = "Paste from Clipboard" })
 vim.keymap.set("t", "<D-v>", function()
     vim.api.nvim_paste(vim.fn.getreg("+"), true, -1)
 end, { desc = "Paste from Clipboard" })
