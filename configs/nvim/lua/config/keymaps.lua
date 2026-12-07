@@ -31,6 +31,8 @@ vim.keymap.set("n", "<leader>h", "<C-w>s", { desc = "Split window horizontally" 
 vim.keymap.set("n", "<leader>se", "<C-w>=", { desc = "Make splits equal size" })
 vim.keymap.set("n", "<Right>", "<C-w><")
 vim.keymap.set("n", "<Left>", "<C-w>>")
+vim.keymap.set("n", "<Up>", "<C-w>+")
+vim.keymap.set("n", "<Down>", "<C-w>-")
 vim.keymap.set("n", "<leader>sx", "<cmd>close<CR>", { desc = "Close current split" })
 
 --buffer
