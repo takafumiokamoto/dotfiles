@@ -1,0 +1,113 @@
+unlet! skip_defaults_vim
+source $VIMRUNTIME/defaults.vim
+
+set encoding=utf-8
+set hidden
+set hlsearch
+set autoread
+set belloff=all
+set smarttab
+set nojoinspaces
+set nostartofline
+set sidescroll=1
+set display=lastline
+set formatoptions+=j
+set complete-=i
+set history=10000
+set wildoptions=pum
+set ttimeout ttimeoutlen=50
+
+packadd! matchit
+silent! packadd! comment
+silent! packadd! editorconfig
+
+let &t_SI = "\e[6 q"
+let &t_SR = "\e[4 q"
+let &t_EI = "\e[2 q"
+let &t_ti .= "\e[2 q"
+let &t_te .= "\e[0 q"
+
+let g:mapleader = ' '
+let g:maplocalleader = '\'
+set termguicolors
+set background=dark
+silent! colorscheme habamax
+set mouse=a
+set nowrap
+set breakindent
+set ignorecase
+set smartcase
+set cursorline
+set scrolloff=20
+set confirm
+set autoindent
+set backspace=indent,eol,start
+set noswapfile
+set expandtab
+set tabstop=4
+set shiftwidth=4
+set laststatus=0
+set splitbelow
+
+" --- keymaps (configs/nvim/lua/config/keymaps.lua) ---
+
+" clipboard
+" Cmd is <D-...> in MacVim. In a terminal it arrives as <T-...>, and only when the terminal
+" speaks the kitty keyboard protocol and does not use the key itself.
+vnoremap <D-c> "+y
+vnoremap <T-c> "+y
+vnoremap <D-x> "+d
+vnoremap <T-x> "+d
+nnoremap <D-a> ggVG
+nnoremap <T-a> ggVG
+
+" navigation
+nnoremap <C-h> <C-w><C-h>
+nnoremap <C-l> <C-w><C-l>
+nnoremap <C-j> <C-w><C-j>
+nnoremap <C-k> <C-w><C-k>
+
+" tab
+nnoremap <leader>to <Cmd>tabnew<CR>
+nnoremap <leader>tx <Cmd>tabclose<CR>
+nnoremap <leader>tn <Cmd>tabn<CR>
+nnoremap <leader>tp <Cmd>tabp<CR>
+nnoremap <leader>tf <Cmd>tab split<CR>
+
+" split
+nnoremap <leader>v <C-w>v
+nnoremap <leader>h <C-w>s
+nnoremap <leader>se <C-w>=
+nnoremap <Right> <C-w><
+nnoremap <Left> <C-w>>
+nnoremap <Up> <C-w>+
+nnoremap <Down> <C-w>-
+nnoremap <leader>sx <Cmd>close<CR>
+
+" buffer
+nnoremap <S-l> <Cmd>bnext<CR>
+nnoremap <S-h> <Cmd>bprevious<CR>
+
+" miscellaneous
+inoremap jk <Esc>
+nnoremap <leader>+ <C-a>
+nnoremap <leader>- <C-x>
+xnoremap < <gv
+xnoremap > >gv
+xnoremap J :m '>+1<CR>gv=gv
+xnoremap K :m '<-2<CR>gv=gv
+
+" --- Neovim's default mappings ---
+nnoremap Y y$
+nnoremap & :&&<CR>
+inoremap <C-u> <C-g>u<C-u>
+inoremap <C-w> <C-g>u<C-w>
+nnoremap [b <Cmd>bprevious<CR>
+nnoremap ]b <Cmd>bnext<CR>
+nnoremap [q <Cmd>cprevious<CR>
+nnoremap ]q <Cmd>cnext<CR>
+nnoremap [l <Cmd>lprevious<CR>
+nnoremap ]l <Cmd>lnext<CR>
+
+set path+=**
+

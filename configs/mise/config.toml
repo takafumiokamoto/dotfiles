@@ -86,6 +86,7 @@ bin = "zsh-autosuggestions.zsh"
 [dotfiles]
 "~/.config/mise" = { source = ".", mode = "symlink" }
 "~/.config/nvim" = { source = "../nvim", mode = "symlink" }
+"~/.vim/vimrc" = { source = "../vim/vimrc", mode = "symlink" }
 "~/.config/starship" = { source = "../starship", mode = "symlink" }
 "~/.clang-format" = { source = "../clang-format/.clang-format", mode = "symlink" }
 "~/.editorconfig" = { source = "../editorconfig/.editorconfig", mode = "symlink" }
