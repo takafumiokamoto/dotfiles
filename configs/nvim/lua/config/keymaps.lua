@@ -41,7 +41,6 @@ vim.keymap.set("n", "<S-h>", "<cmd>bprevious<CR>", { desc = "Go to previous buff
 
 --miscellaneous
 vim.keymap.set("i", "jk", "<ESC>", { desc = "" })
-vim.keymap.set("i", "<C-h>", "<C-w>", { desc = "Delete word" })
 vim.keymap.set("n", "<leader>nh", ":nohl<CR>", { desc = "clear search highlights" })
 vim.keymap.set("n", "<leader>+", "<C-a>", { desc = "Increment number" })
 vim.keymap.set("n", "<leader>-", "<C-x>", { desc = "Decrement number" })
@@ -50,13 +49,23 @@ vim.keymap.set("x", ">", ">gv", { desc = "Indent lines" })
 vim.keymap.set("x", "J", ":m '>+1<CR>gv=gv", { desc = "Move lines down" })
 vim.keymap.set("x", "K", ":m '<-2<CR>gv=gv", { desc = "Move lines up" })
 
--- Emacs-like cursor movement in Insert mode
-vim.keymap.set("i", "<C-f>", "<Right>", { desc = "Forward char" })
-vim.keymap.set("i", "<C-b>", "<Left>", { desc = "Backward char" })
+-- Emacs-like editing in Insert and Command-line modes
+vim.keymap.set({ "i", "c" }, "<C-f>", "<Right>", { desc = "Forward char" })
+vim.keymap.set({ "i", "c" }, "<C-b>", "<Left>", { desc = "Backward char" })
 vim.keymap.set("i", "<C-n>", "<Down>", { desc = "Next line" })
 vim.keymap.set("i", "<C-p>", "<Up>", { desc = "Previous line" })
-vim.keymap.set("i", "<C-a>", "<Home>", { desc = "Beginning of line" })
-vim.keymap.set("i", "<C-e>", "<End>", { desc = "End of line" })
+vim.keymap.set({ "i", "c" }, "<C-a>", "<Home>", { desc = "Beginning of line" })
+vim.keymap.set({ "i", "c" }, "<C-e>", "<End>", { desc = "End of line" })
+vim.keymap.set({ "i", "c" }, "<C-d>", "<Del>", { desc = "Delete char forward" })
+vim.keymap.set("i", "<C-k>", function()
+    return vim.fn.col(".") > #vim.fn.getline(".") and "" or "<C-g>u<C-o>D"
+end, { expr = true, desc = "Delete to end of line" })
+vim.keymap.set({ "i", "c" }, "<M-f>", "<C-Right>", { desc = "Forward word" })
+vim.keymap.set({ "i", "c" }, "<M-b>", "<C-Left>", { desc = "Backward word" })
+vim.keymap.set({ "i", "c" }, "<M-BS>", "<C-w>", { desc = "Delete word backward" })
+vim.keymap.set("i", "<M-d>", function()
+    return vim.fn.col(".") > #vim.fn.getline(".") and "" or "<C-g>u<C-o>dw"
+end, { expr = true, desc = "Delete word forward" })
 
 vim.keymap.set("n", "<leader>us", function()
     vim.o.laststatus = vim.o.laststatus == 0 and 3 or 0
