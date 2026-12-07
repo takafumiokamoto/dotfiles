@@ -137,6 +137,27 @@
                         ]
                     },
                     {
+                        "description": "Hyper + E → メニューバー検索 (⌘⇧/)",
+                        "manipulators": [
+                            {
+                                "type": "basic",
+                                "from": {
+                                    "key_code": "e",
+                                    "modifiers": {
+                                        "mandatory": ["command", "control", "option", "shift"]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "key_code": "slash",
+                                        "modifiers": ["left_command", "left_shift"],
+                                        "repeat": false
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
                         "description": "Hyper + キー → ウインドウ操作",
                         "manipulators": [
                             {
