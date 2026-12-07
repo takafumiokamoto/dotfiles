@@ -15,6 +15,7 @@ after-startup-command = [
 on-window-detected = [
   { if.app-id = 'com.superlogical.rex', run = ['layout tiling'] },
   { if.app-id = 'com.apple.finder', run = ['layout floating'] },
+  { if.app-id = 'com.coteditor.CotEditor', run = ['layout floating'] },
 ]
 
 # Start AeroSpace at login
