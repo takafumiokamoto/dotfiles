@@ -193,6 +193,27 @@
                                 "type": "basic"
                             }
                         ]
+                    },
+                    {
+                        "description": "Control + Backspace → Option + ⌫ (後方単語削除)",
+                        "manipulators": [
+                            {
+                                "type": "basic",
+                                "from": {
+                                    "key_code": "delete_or_backspace",
+                                    "modifiers": {
+                                        "mandatory": ["control"],
+                                        "optional": ["caps_lock"]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "key_code": "delete_or_backspace",
+                                        "modifiers": ["left_option"]
+                                    }
+                                ]
+                            }
+                        ]
                     }
                 ]
             },
