@@ -29,6 +29,7 @@ return {
                     line_numbers = true,
                     cursor_line_number = true,
                     floating_windows = true,
+                    file_tree = true,
                 },
             })
         end,
