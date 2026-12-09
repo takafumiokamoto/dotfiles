@@ -31,6 +31,11 @@ return {
                     floating_windows = true,
                     file_tree = true,
                 },
+                highlight_overrides = {
+                    dark = function(highlighter, colors)
+                        highlighter.set("NvimTreeRootFolder", { fg = colors.fg })
+                    end,
+                },
             })
         end,
     },

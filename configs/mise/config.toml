@@ -57,6 +57,10 @@ shfmt = "latest"
 terraform = "latest"
 terraform-ls = "latest"
 
+# Kubernetes
+kind = "latest"
+kubectl = "latest"
+
 # editor (macOS uses Homebrew)
 neovim = { version = "latest", os = ["linux"] }
 
